@@ -112,3 +112,9 @@ small{color:var(--mint)}
 .groups li{font:500 13px "IBM Plex Mono",monospace;color:var(--mint);background:#172728;border:1px solid #365751;border-radius:8px;padding:7px 12px}
 @media(max-width:760px){.groups{grid-template-columns:1fr}.hero .touch{margin-top:16px}}
 @media(max-width:390px){.hero .button{padding:14px;margin-right:10px}.hero .touch{font-size:13px}}
+.hero-actions{display:flex;align-items:center;gap:16px 22px;flex-wrap:wrap}
+.hero-actions .button,.hero-actions .touch{margin:0}
+@media(max-width:540px),(min-width:761px) and (max-width:1120px){
+.hero-actions{display:grid;grid-template-columns:max-content max-content;gap:16px}
+.hero-actions .button{grid-column:1/-1;justify-self:start}
+}
