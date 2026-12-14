@@ -50,8 +50,8 @@ function animate(time){
 }
 function play(active){
   cancelAnimationFrame(frame)
-  button.textContent=active?'Ⅱ':'▶'
-  button.setAttribute('aria-label',active?'Pause animation':'Play animation')
+  button.textContent=active?'Pause animation':'Play animation'
+
   frame=active?requestAnimationFrame(animate):null
 }
 button.onclick=()=>play(!frame)
@@ -61,5 +61,6 @@ new ResizeObserver(()=>{
   draw()
 }).observe(canvas)
 play(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+
 
 
