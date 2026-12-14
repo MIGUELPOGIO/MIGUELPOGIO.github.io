@@ -33,10 +33,10 @@ function draw(){
     return {path,depth}
   })
   ctx.lineWidth=s*.021
-  ctx.fillStyle='#fff4df'
+  ctx.fillStyle='#083f40'
   for(const {path,depth} of paths.sort((a,b)=>a.depth-b.depth)){
     ctx.fill(path)
-    ctx.strokeStyle=depth<-.6?'#d9400b':'#fa501c'
+    ctx.strokeStyle=depth<-.6?'#48b2a5':'#edc176'
     ctx.stroke(path)
   }
 }
@@ -61,4 +61,5 @@ new ResizeObserver(()=>{
   draw()
 }).observe(canvas)
 play(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+
 
